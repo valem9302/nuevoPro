@@ -1,5 +1,4 @@
 {
-<<<<<<< HEAD
   "name": "estilo_chic_sj",
   "private": true,
   "version": "0.0.0",
@@ -24,11 +23,8 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
-    "vite": "^8.0.12"
-=======
-  "devDependencies": {
+    "vite": "^8.0.12",
     "@tailwindcss/vite": "^4.3.0",
     "tailwindcss": "^4.3.0"
->>>>>>> 899b066d66ff99c2712bcad2348b9ed0f6d7aac9
   }
 }
